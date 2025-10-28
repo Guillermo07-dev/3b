@@ -1,0 +1,20 @@
+{
+  "materias": [
+    {
+      "nombre": "Programación",
+      "nota": 10
+    },
+    {
+      "nombre": "Matemática",
+      "nota": 10
+    },
+    {
+      "nombre": "Sistemas",
+      "nota": 9
+    },
+    {
+      "nombre": "Inglés",
+      "nota": 6
+    }
+  ]
+}
